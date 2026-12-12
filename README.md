@@ -62,7 +62,9 @@ style={textStyles.h1}
 
 ### Using Enhanced Components
 ```jsx
-import { EnhancedButton, EnhancedCard, EnhancedText } from '@/components/ui'
+import { EnhancedButton } from '@/components/ui/enhanced-button'
+import { EnhancedCard } from '@/components/ui/enhanced-card'
+import { EnhancedText } from '@/components/ui/enhanced-text'
 
 <EnhancedButton variant="primary" size="lg">
   Click me
@@ -99,7 +101,7 @@ const hoverRef = useHoverAnimation()
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/zeeshan9/zeeshan-portfolio.git
+git clone https://github.com/zeeshan9/zeeshan-nextjs-portfolio.git
 ```
 
 2. Install dependencies:
